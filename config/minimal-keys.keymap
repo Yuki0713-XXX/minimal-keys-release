@@ -50,13 +50,13 @@
         Mac_copy {
             bindings = <&kp LG(C)>;
             key-positions = <24 26>;
-            layers = <0 5 7 6 2 10 11 12>;
+            layers = <0 5 6 2 10 11 12 4>;
         };
 
         Mac_Paste {
             bindings = <&kp LG(V)>;
             key-positions = <24 25>;
-            layers = <0 5 7 6 10 11 2 12>;
+            layers = <0 5 6 10 11 2 12 4>;
         };
 
         Mac_Cut {
@@ -191,6 +191,70 @@
                 <&kp CAPS>;
 
             label = "IPAD_APPSWITCH";
+        };
+
+        iPad_Dock: iPad_Dock {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings =
+                <&macro_press>,
+                <&kp CAPS>,
+                <&macro_wait_time 50>,
+                <&macro_tap>,
+                <&kp A>,
+                <&macro_release>,
+                <&kp CAPS>;
+
+            label = "IPAD_DOCK";
+        };
+
+        iPad_ControlCenter: iPad_ControlCenter {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings =
+                <&macro_press>,
+                <&kp CAPS>,
+                <&macro_wait_time 50>,
+                <&macro_tap>,
+                <&kp C>,
+                <&macro_release>,
+                <&kp CAPS>;
+
+            label = "IPAD_CONTROLCENTER";
+        };
+
+        iPad_Notification: iPad_Notification {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings =
+                <&macro_press>,
+                <&kp CAPS>,
+                <&macro_wait_time 50>,
+                <&macro_tap>,
+                <&kp N>,
+                <&macro_release>,
+                <&kp CAPS>;
+
+            label = "IPAD_NOTIFICATION";
+        };
+
+        iPad_AppLibrary: iPad_AppLibrary {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings =
+                <&macro_press>,
+                <&kp CAPS>,
+                <&macro_press>,
+                <&kp LEFT_SHIFT>,
+                <&macro_wait_time 50>,
+                <&macro_tap>,
+                <&kp A &kp LEFT_SHIFT>,
+                <&macro_release>,
+                <&kp CAPS>,
+                <&macro_release>,
+                <&macro_press>;
+
+            label = "IPAD_APPLIBRARY";
         };
     };
 
@@ -346,10 +410,10 @@
 
         iPad_fn {
             bindings = <
-&trans  &kp LC(K)     &kp LC(SEMICOLON)  &kp LC(L)            &kp LC(SINGLE_QUOTE)                                &kp LG(H)            &kp LS(N7)  &kp LS(N8)  &kp LS(N9)  &trans
-&trans  &trans        &trans             &kp LC(J)            &kp LG(H)             &trans    &kp LG(LEFT_ARROW)  &kp LG(RIGHT_ARROW)  &kp LS(N4)  &kp LS(N5)  &kp LS(N6)  &kp LG(W)
-&trans  &kp LG(LEFT)  &kp LG(H)          &kp LG(RIGHT_ARROW)  &trans                &trans    &trans              &kp LG(H)            &kp LS(N1)  &kp LS(N2)  &kp LS(N3)  &trans
-&trans  &trans        &trans             &trans               &trans                &trans    &trans              &trans                                                   &trans
+&trans  &kp LC(K)      &kp LC(SEMICOLON)  &kp LC(L)            &kp LC(SINGLE_QUOTE)                                &kp LG(H)            &kp LS(N7)  &kp LS(N8)  &kp LS(N9)  &trans
+&trans  &kp LG(SPACE)  &trans             &kp LC(J)            &kp LG(H)             &trans    &kp LG(LEFT_ARROW)  &kp LG(RIGHT_ARROW)  &kp LS(N4)  &kp LS(N5)  &kp LS(N6)  &kp LG(W)
+&trans  &kp LG(LEFT)   &kp LG(H)          &kp LG(RIGHT_ARROW)  &trans                &trans    &trans              &kp LG(H)            &kp LS(N1)  &kp LS(N2)  &kp LS(N3)  &trans
+&trans  &trans         &trans             &trans               &trans                &trans    &trans              &trans                                                   &trans
             >;
 
             sensor-bindings = <&inc_dec_kp C_VOLUME_DOWN C_VOLUME_UP>;
@@ -381,7 +445,7 @@
             bindings = <
 &trans  &trans          &kp UP_ARROW    &trans           &trans                    &trans  &trans   &trans   &trans    &trans
 &trans  &kp LEFT_ARROW  &kp DOWN_ARROW  &kp RIGHT_ARROW  &trans  &trans    &trans  &trans  &sw_Mac  &sw_Win  &sw_iPad  &trans
-&trans  &trans          &trans          &trans           &trans  &trans    &trans  &trans  &trans   &trans   &trans    &bt BT_CLR_ALL
+&trans  &trans          &trans          &trans           &trans  &trans    &trans  &trans  &trans   &trans   &trans    &trans
 &trans  &trans          &trans          &trans           &trans  &trans    &trans  &trans                              &bt BT_CLR
             >;
         };
