@@ -30,6 +30,7 @@
         question {
             bindings = <&kp QUESTION>;
             key-positions = <32 33>;
+            timeout-ms = <100>;
         };
 
         L_click {
@@ -86,6 +87,7 @@
         Question2 {
             bindings = <&kp QUESTION>;
             key-positions = <31 32 33>;
+            timeout-ms = <100>;
         };
     };
 
