@@ -183,12 +183,12 @@
             #binding-cells = <0>;
             bindings =
                 <&macro_press>,
-                <&kp GLOBE>,
+                <&kp CAPS>,
                 <&macro_wait_time 50>,
                 <&macro_tap>,
                 <&kp UP_ARROW>,
                 <&macro_release>,
-                <&kp GLOBE>;
+                <&kp CAPS>;
 
             label = "IPAD_APPSWITCH";
         };
