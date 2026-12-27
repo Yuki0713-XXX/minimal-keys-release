@@ -184,10 +184,9 @@
             bindings =
                 <&macro_press>,
                 <&kp CAPS>,
-                <&macro_wait_time 200>,
+                <&macro_wait_time 50>,
                 <&macro_tap>,
                 <&kp UP_ARROW>,
-                <&macro_wait_time 200>,
                 <&macro_release>,
                 <&kp CAPS>;
 
