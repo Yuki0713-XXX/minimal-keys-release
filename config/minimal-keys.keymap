@@ -248,11 +248,11 @@
                 <&kp LEFT_SHIFT>,
                 <&macro_wait_time 50>,
                 <&macro_tap>,
-                <&kp A &kp LEFT_SHIFT>,
+                <&kp A>,
                 <&macro_release>,
-                <&kp CAPS>,
+                <&kp LEFT_SHIFT>,
                 <&macro_release>,
-                <&macro_press>;
+                <&kp CAPS>;
 
             label = "IPAD_APPLIBRARY";
         };
@@ -410,10 +410,10 @@
 
         iPad_fn {
             bindings = <
-&trans  &kp LC(K)      &kp LC(SEMICOLON)  &kp LC(L)            &kp LC(SINGLE_QUOTE)                                &kp LG(H)            &kp LS(N7)  &kp LS(N8)  &kp LS(N9)  &trans
-&trans  &kp LG(SPACE)  &trans             &kp LC(J)            &kp LG(H)             &trans    &kp LG(LEFT_ARROW)  &kp LG(RIGHT_ARROW)  &kp LS(N4)  &kp LS(N5)  &kp LS(N6)  &kp LG(W)
-&trans  &kp LG(LEFT)   &kp LG(H)          &kp LG(RIGHT_ARROW)  &trans                &trans    &trans              &kp LG(H)            &kp LS(N1)  &kp LS(N2)  &kp LS(N3)  &trans
-&trans  &trans         &trans             &trans               &trans                &trans    &trans              &trans                                                   &trans
+&trans  &kp LC(K)      &kp LC(SEMICOLON)    &kp LC(L)            &kp LC(SINGLE_QUOTE)                                &iPad_AppLibrary     &kp LS(N7)  &kp LS(N8)  &kp LS(N9)  &trans
+&trans  &kp LG(SPACE)  &iPad_Dock           &kp LC(J)            &kp LG(H)             &trans    &kp LG(LEFT_ARROW)  &kp LG(RIGHT_ARROW)  &kp LS(N4)  &kp LS(N5)  &kp LS(N6)  &kp LG(W)
+&trans  &kp LG(LEFT)   &iPad_ControlCenter  &kp LG(RIGHT_ARROW)  &trans                &trans    &trans              &iPad_Notification   &kp LS(N1)  &kp LS(N2)  &kp LS(N3)  &trans
+&trans  &trans         &trans               &trans               &trans                &trans    &trans              &trans                                                   &trans
             >;
 
             sensor-bindings = <&inc_dec_kp C_VOLUME_DOWN C_VOLUME_UP>;
