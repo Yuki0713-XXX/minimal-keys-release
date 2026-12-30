@@ -295,34 +295,6 @@
             #binding-cells = <1>;
             toggle-mode = "off";
         };
-
-        td_z: td_z {
-            compatible = "zmk,behavior-tap-dance";
-            label = "TD_Z";
-            #binding-cells = <0>;
-            bindings = <&kp Z>, <&kp TAB>;
-        };
-
-        td_w: td_w {
-            compatible = "zmk,behavior-tap-dance";
-            label = "TD_W";
-            #binding-cells = <0>;
-            bindings = <&kp W>, <&kp ESCAPE>;
-        };
-
-        td_dot: td_dot {
-            compatible = "zmk,behavior-tap-dance";
-            label = "TD_DOT";
-            #binding-cells = <0>;
-            bindings = <&kp DOT>, <&kp QUESTION>;
-        };
-
-        td_minus: td_minus {
-            compatible = "zmk,behavior-tap-dance";
-            label = "TD_MINUS";
-            #binding-cells = <0>;
-            bindings = <&kp MINUS>, <&kp LS(MINUS)>;
-        };
     };
 
     keymap {
@@ -330,9 +302,9 @@
 
         Mac {
             bindings = <
-&kp Q      &td_w      &kp E         &kp R                      &kp T                                                                         &kp Y        &kp U  &kp I      &kp O    &kp P
-&kp A      &kp S      &kp D         &kp F                      &kp G                 &kp INT_YEN                    &kp LS(INTERNATIONAL_1)  &kp H        &kp J  &lt 3 K    &lt 6 L  &td_minus
-&td_z      &kp X      &kp C         &kp V                      &kp B                 &lt 13 LEFT_BRACKET            &kp SLASH                &kp N        &kp M  &kp COMMA  &td_dot  &kp SEMICOLON
+&kp Q      &kp W      &kp E         &kp R                      &kp T                                                                         &kp Y        &kp U  &kp I      &kp O    &kp P
+&kp A      &kp S      &kp D         &kp F                      &kp G                 &kp INT_YEN                    &kp LS(INTERNATIONAL_1)  &kp H        &kp J  &lt 3 K    &lt 6 L  &kp MINUS
+&kp Z      &kp X      &kp C         &kp V                      &kp B                 &lt 13 LEFT_BRACKET            &kp SLASH                &kp N        &kp M  &kp COMMA  &kp DOT  &kp SEMICOLON
 &kp LG(Z)  &kp LCTRL  &kp LEFT_ALT  &mt LEFT_ALT INT_MUHENKAN  &mt LEFT_SHIFT SPACE  &mt LEFT_COMMAND INT_HENKAN    &lt 4 BACKSPACE          &lt 5 ENTER                             &kp LS(LG(NUMBER_4))
             >;
 
@@ -341,9 +313,9 @@
 
         Win {
             bindings = <
-&kp Q      &td_w         &kp E         &kp R                      &kp T                                                                  &kp Y        &kp U  &kp I      &kp O    &kp P
-&kp A      &kp S         &kp D         &kp F                      &kp G                 &kp INT_YEN             &kp LS(INTERNATIONAL_1)  &kp H        &kp J  &lt 3 K    &lt 9 L  &td_minus
-&td_z      &kp X         &kp C         &kp V                      &kp B                 &lt 13 LEFT_BRACKET     &kp SLASH                &kp N        &kp M  &kp COMMA  &td_dot  &kp SEMICOLON
+&kp Q      &kp W         &kp E         &kp R                      &kp T                                                                  &kp Y        &kp U  &kp I      &kp O    &kp P
+&kp A      &kp S         &kp D         &kp F                      &kp G                 &kp INT_YEN             &kp LS(INTERNATIONAL_1)  &kp H        &kp J  &lt 3 K    &lt 9 L  &kp MINUS
+&kp Z      &kp X         &kp C         &kp V                      &kp B                 &lt 13 LEFT_BRACKET     &kp SLASH                &kp N        &kp M  &kp COMMA  &kp DOT  &kp SEMICOLON
 &kp LC(Z)  &kp LEFT_GUI  &kp LEFT_ALT  &mt LEFT_ALT INT_MUHENKAN  &mt LEFT_SHIFT SPACE  &mt LCTRL INT_HENKAN    &lt 7 BACKSPACE          &lt 8 ENTER                             &kp PRINTSCREEN
             >;
 
@@ -352,9 +324,9 @@
 
         iPad {
             bindings = <
-&kp Q      &td_w                                 &kp E         &kp R               &kp T                                                                    &kp Y         &kp U  &kp I      &kp O     &kp P
-&kp A      &kp S                                 &kp D         &kp F               &kp G                 &kp INTERNATIONAL_3       &kp LS(INTERNATIONAL_1)  &kp H         &kp J  &lt 3 K    &lt 12 L  &td_minus
-&td_z      &kp X                                 &kp C         &kp V               &kp B                 &lt 13 LEFT_BRACKET       &kp SLASH                &kp N         &kp M  &kp COMMA  &td_dot   &kp SEMICOLON
+&kp Q      &kp W                                 &kp E         &kp R               &kp T                                                                    &kp Y         &kp U  &kp I      &kp O     &kp P
+&kp A      &kp S                                 &kp D         &kp F               &kp G                 &kp INTERNATIONAL_3       &kp LS(INTERNATIONAL_1)  &kp H         &kp J  &lt 3 K    &lt 12 L  &kp MINUS
+&kp Z      &kp X                                 &kp C         &kp V               &kp B                 &lt 13 LEFT_BRACKET       &kp SLASH                &kp N         &kp M  &kp COMMA  &kp DOT   &kp SEMICOLON
 &kp LG(Z)  &kp C_AC_NEXT_KEYBOARD_LAYOUT_SELECT  &kp LEFT_ALT  &mt LEFT_ALT LANG2  &mt LEFT_SHIFT SPACE  &mt LEFT_COMMAND LANG1    &lt 10 BACKSPACE         &lt 11 ENTER                              &kp LS(LG(NUMBER_4))
             >;
 
