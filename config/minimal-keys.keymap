@@ -295,6 +295,27 @@
             #binding-cells = <1>;
             toggle-mode = "off";
         };
+
+        td_z: td_z {
+            compatible = "zmk,behavior-tap-dance";
+            label = "TD_Z";
+            #binding-cells = <0>;
+            bindings = <&kp Z>, <&kp TAB>;
+        };
+
+        td_x: td_x {
+            compatible = "zmk,behavior-tap-dance";
+            label = "TD_X";
+            #binding-cells = <0>;
+            bindings = <&kp X>, <&kp ESCAPE>;
+        };
+
+        td_dot: td_dot {
+            compatible = "zmk,behavior-tap-dance";
+            label = "TD_DOT";
+            #binding-cells = <0>;
+            bindings = <&kp DOT>, <&kp QUESTION>;
+        };
     };
 
     keymap {
